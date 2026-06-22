@@ -1,0 +1,7 @@
+# Core (required)
+numpy>=1.21
+scipy>=1.7        # matrix sqrt for FID, Savitzky-Golay smoothing, peak picking
+
+# Optional - only needed to extract musical beats from raw audio for BAS.
+# BAS also accepts precomputed beat times, so librosa is not strictly required.
+# librosa>=0.10
